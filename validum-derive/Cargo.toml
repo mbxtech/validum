@@ -1,0 +1,19 @@
+[package]
+name = "validum_derive"
+version = "0.1.0"
+description = "Derive macro for the validum validation crate"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/mbxtech/validum"
+
+[lib]
+proc-macro = true
+
+[dependencies]
+proc-macro2 = "1"
+quote = "1"
+syn = { version = "3.0.9", features = ["full"] }
+regex.workspace = true
+
+[lints]
+workspace = true

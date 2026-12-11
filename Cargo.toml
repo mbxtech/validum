@@ -1,0 +1,30 @@
+[package]
+name = "validum"
+version = "0.1.0"
+description = "Declarative struct validation for Rust with a derive macro"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/mbxtech/validum"
+
+[dependencies]
+validum_derive.workspace = true
+serde.workspace = true
+regex.workspace = true
+
+[lints]
+workspace = true
+
+[workspace]
+members = ["validum-derive"]
+resolver = "2"
+
+[workspace.lints.clippy]
+unwrap_used = "warn"
+expect_used = "warn"
+clone_on_ref_ptr = "warn"
+redundant_clone = "warn"
+
+[workspace.dependencies]
+validum_derive = { path = "./validum-derive", version = "0.1.0" }
+serde = { version = "1.0.228", features = ["derive"] }
+regex = "1.12.3"
